@@ -19,6 +19,7 @@
 <link rel="stylesheet" href="assets/tienda.css">
 
 
+
 <meta name="generator" content="unicom-tienda">
 </head>
 <body>
@@ -28,13 +29,15 @@
 </header>
 <main class="wrap">
   
+  <section class="banda-ofertas" id="banda-ofertas" hidden><div><b>🏷 Ofertas</b> <span id="banda-ofertas-txt"></span></div><button class="btn" type="button" data-accion="ver-ofertas">Ver ofertas</button></section>
   <div class="barra"><input id="q" type="search" placeholder="Buscar productos" aria-label="Buscar productos" autocomplete="off"></div>
-  <div class="cats"><button class="cat" data-c="" aria-pressed="true">Todos</button><button class="cat" data-c="TODOS" aria-pressed="false">TODOS</button></div>
-  <div class="grid"><article class="card" data-c="TODOS" data-n="abono mensual todos">
+  <div class="cats"><button class="cat" data-c="" aria-pressed="true">Todos</button><button class="cat cat-ofertas" data-c="" data-ofertas="1" aria-pressed="false" hidden>🏷 Ofertas</button><button class="cat" data-c="TODOS" aria-pressed="false">TODOS</button></div>
+  <div class="grid"><article class="card" data-id="3187" data-c="TODOS" data-n="abono mensual todos">
   <a class="foto" href="p/3187/" aria-label="ABONO MENSUAL"><img loading="lazy" src="img/3187-57a658e834.jpg" alt="ABONO MENSUAL"></a>
   <div class="info">
     <a class="nombre" href="p/3187/">ABONO MENSUAL</a>
-    <div class="precio">$ 3.776,57</div>
+    <div class="precio" data-precio="3187">$ 3.776,57</div>
+    <div class="of-detalle" data-of-detalle="3187" hidden></div>
     <span class="stock ok">En stock</span>
   </div>
   <div class="acc">
@@ -58,7 +61,8 @@
   <div class="cuerpo" id="panel-cuerpo"></div>
   <footer id="panel-pie"></footer>
 </aside>
-<script type="application/json" id="datos">{"base":"https://unicomsoluciones.github.io/tienda","modo":"estatico","urlProducto":"https://unicomsoluciones.github.io/tienda/p/{id}/","urlTienda":"https://unicomsoluciones.github.io/tienda/","estado":"estado.json","nombre":"ADORYAN RAMONA DAIANA LINET","whatsapp":"","productos":{"3187":{"n":"ABONO MENSUAL","p":3776.57,"s":null,"sin":false,"st":"En stock","f":"img/3187-57a658e834.jpg"}}}</script>
+<script type="application/json" id="datos">{"ofertas":[],"horarioOfertas":{"activo":false,"desde":"","hasta":""},"base":"https://unicomsoluciones.github.io/tienda","modo":"estatico","urlProducto":"https://unicomsoluciones.github.io/tienda/p/{id}/","urlTienda":"https://unicomsoluciones.github.io/tienda/","estado":"estado.json","nombre":"ADORYAN RAMONA DAIANA LINET","whatsapp":"","productos":{"3187":{"n":"ABONO MENSUAL","p":3776.57,"s":null,"sin":false,"st":"En stock","f":"img/3187-57a658e834.jpg","c":"TODOS","sr":""}}}</script>
+<script src="assets/ofertas.js" defer></script>
 <script src="assets/tienda.js" defer></script>
 </body>
 </html>
